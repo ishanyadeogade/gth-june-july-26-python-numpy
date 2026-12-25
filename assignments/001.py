@@ -1,5 +1,25 @@
 
+import numpy as np
 
+no_of_students = int(input("number of students : "))
+no_of_subject = int(input("number of subjects : "))
+arr = np.full((no_of_students,no_of_subject),0)
+print(arr)
+
+i=0
+while i<no_of_students:
+    print("subject marks for student ",i+1)
+    j=0
+    while j<no_of_subject:
+        print("subject ",j+1," : ",end=" ")
+        arr[i][j]=int(input())
+        j+=1
+    i+=1
+
+print(arr)
+
+print("total marks obtained by each student")
+print(np.sum(arr,axis=1))
 
 """
 Assignment 1: Student Marks Analysis System
